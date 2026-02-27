@@ -1,0 +1,130 @@
+{
+  "colspanHeaderArray": [
+    {
+      "name": "Szerző"
+    },
+    {
+      "name": "Mű"
+    },
+    {
+      "name": "Fogalmak",
+      "colspan": 2
+    }
+  ],
+  "colspanDataArr": [
+    {
+      "szerzo": "Ady Endre",
+      "mu": "Őrizem a szemed",
+      "fogalom1": "Csinszka-vers",
+      "fogalom2": "hitvesi költészet"
+    },
+    {
+      "szerzo": "Babits Mihály",
+      "mu": "In Horatium",
+      "fogalom1": "óda"
+    },
+    {
+      "szerzo": "Kosztolányi Dezső",
+      "mu": "A szegény kisgyermek panaszai",
+      "fogalom1": "versciklus",
+      "fogalom2": "freudizmus"
+    }
+  ],
+  "colspanFormFieldList": [
+    {
+      "label": "Szerző",
+      "name": "szerzo",
+      "id": "elso",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Mű",
+      "name": "mu",
+      "id": "masodik",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Fogalom 1",
+      "name": "fogalom1",
+      "id": "harmadik",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Fogalom 2",
+      "name": "fogalom2",
+      "id": "negyedik",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "rowspanHeaderArray": [
+    {
+      "name": "Szerző"
+    },
+    {
+      "name": "Mű"
+    },
+    {
+      "name": "Fogalom"
+    }
+  ],
+  "rowspanTableArray": [
+    {
+      "szerzo": "Franz Kafka",
+      "mu1": "Az átváltozás",
+      "fogalom1": "groteszk"
+    },
+    {
+      "szerzo": "Thomas Mann",
+      "mu1": "Mario és a varázsló",
+      "fogalom1": "kisregény"
+    },
+    {
+      "szerzo": "Appolliniare",
+      "mu1": "A megsebzett galamb és a szökőkút",
+      "fogalom1": "képvers",
+      "mu2": "Búcsú",
+      "fogalom2": "avantgárd"
+    }
+  ],
+  "rowspanFormFieldList": [
+    {
+      "label": "Szerző",
+      "name": "szerzo",
+      "id": "elso",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Mű 1",
+      "name": "mu1",
+      "id": "masodik",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Fogalom 1",
+      "name": "fogalom1",
+      "id": "harmadik",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Mű 2",
+      "name": "mu2",
+      "id": "negyedik",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "Fogalom 2",
+      "name": "fogalom2",
+      "id": "otodik",
+      "type": "text",
+      "required": false
+    }
+  ]
+}
